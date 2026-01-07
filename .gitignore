@@ -1,0 +1,4 @@
+datafolder/
+verification_samples.json
+__pycache__/
+.venv/
